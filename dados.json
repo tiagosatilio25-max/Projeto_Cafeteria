@@ -1,0 +1,20 @@
+[
+  {
+    "pedidos": [
+      {
+        "nome": "cafe puro",
+        "preco": 50
+      }
+    ],
+    "total": "20.00"
+  },
+  {
+    "pedidos": [
+      {
+        "nome": "cafe",
+        "preco": 25
+      }
+    ],
+    "total": "25.00"
+  }
+]
